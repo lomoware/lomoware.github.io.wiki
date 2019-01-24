@@ -1,5 +1,6 @@
 Build speed test suite by Reference from https://zouhualong.oschina.io/pages/blog/测试工具/SQLite-speedtest
 Result:
+```
 -- Speedtest1 for SQLite 3.26.0 2018-10-27 21:06:44 d60eff493b875366981c5a25000bb6
  100 - 50000 INSERTs into table with no index......................    0.843s
  110 - 50000 ordered INSERTS with one index/PK.....................    1.224s
@@ -34,3 +35,4 @@ Result:
  980 - PRAGMA integrity_check......................................    3.838s
  990 - ANALYZE.....................................................    0.535s
        TOTAL.......................................................   71.880s
+```
